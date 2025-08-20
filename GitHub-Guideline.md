@@ -123,18 +123,18 @@ size: s
 - What we will do next
 - What can be improved
 
-### Notion Template
-# Sprint #N (DD MM → DD MM)
+## Notion Template
+## Sprint #N (DD MM → DD MM)
 
-## Goal
+### Goal
 - Define the main goal of the sprint in 1–2 sentences
 
-## Backlog (linked GitHub view)
+### Backlog (linked GitHub view)
 - [ ] Task 1
 - [ ] Task 2
 - [ ] Task 3
 
-## Risks / Dependencies
+### Risks / Dependencies
 - List risks or external dependencies here
 
 ## Retrospective
