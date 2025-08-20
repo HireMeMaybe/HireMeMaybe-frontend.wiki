@@ -11,6 +11,7 @@ A concise guide for structure, formatting, and PR workflow.
 - **Package manager:** npm
 - **Formatting:** Prettier (`.prettierrc`)
 - **Linting:** ESLint (Next.js default)
+- **Component UI:** shadcn/ui
 
 ---
 
