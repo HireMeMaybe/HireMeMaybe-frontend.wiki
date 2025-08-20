@@ -135,13 +135,25 @@ body: [description] (optional)
 ## Risks / Dependencies
 - List risks or external dependencies here
 
-## Retro
+## Retrospective
 
-### Went well ✅
+### What went wrong
 - Item 1
 - Item 2
 
-### Didn't go well ❌
+### What went well
+- Item 1
+- Item 2
+
+### What we have done
+- Item 1
+- Item 2
+
+### What we will do next
+- Item 1
+- Item 2
+
+### What can be improved
 - Item 1
 - Item 2
 
@@ -154,7 +166,7 @@ body: [description] (optional)
 - Require PR reviews (≥1)
 - Require status checks: build/tests + SonarQube Quality Gate
 - Enforce linear history (squash & merge preferred)
-- Disallow direct pushes to main
+- Disallow direct pushes to prod
 
 ---
 
