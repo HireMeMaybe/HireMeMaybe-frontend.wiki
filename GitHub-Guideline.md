@@ -86,7 +86,7 @@ Implicit explanation of what this PR does
 
 ### Principles
 - Every task/issue is tracked in GitHub Projects
-- Each issue must have: title, description (optional), labels, assignee, estimate, status
+- Each issue must have: title, description (optional), labels, assignee, status
 
 ### Workflow
 1. Create or update an issue
@@ -100,7 +100,7 @@ description: Suggest an idea for this project
 title: "Feature Request"
 labels: [feat]
 body: [description] (optional)
-estimate: s
+size: s
 ```
 
 ## 6. Sprint Planning & Retrospective (Notion)
@@ -108,7 +108,9 @@ estimate: s
 ### Sprint Planning
 - Define Sprint Goal
 - Select issues into Sprint Backlog
-- Capacity & estimates
+- Label issues
+- Size
+- Assignee
 - Risks & dependencies
 
 ### During Sprint
@@ -156,10 +158,6 @@ estimate: s
 ### What can be improved
 - Item 1
 - Item 2
-
-### Actions 🔧
-- [ ] Action item — Owner — Due Date
-- [ ] Another action — Owner — Due Date
 
 ## 8. Branch Protection & Enforcements
 
