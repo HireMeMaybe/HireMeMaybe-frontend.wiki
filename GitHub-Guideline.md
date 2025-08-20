@@ -168,19 +168,7 @@ size: s
 
 ---
 
-## 9. Folder & Config Quick Checklist
-
-- `.github/workflows/` → CI (tests, Sonar, notify)
-- `.github/ISSUE_TEMPLATE/` → issue templates
-- `.github/pull_request_template.md`
-- `sonar-project.properties`
-- `CODEOWNERS`
-- `CONTRIBUTING.md`
-- `README.md`
-
----
-
-## 10. TL;DR
+## 9. TL;DR
 
 - Branch: `type/scope/short-desc`
 - Commit: Conventional Commits
