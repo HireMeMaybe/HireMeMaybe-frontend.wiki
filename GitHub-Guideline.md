@@ -86,21 +86,21 @@ Implicit explanation of what this PR does
 
 ### Principles
 - Every task/issue is tracked in GitHub Projects
-- Each issue must have: title, description, labels, assignee, estimate (optional), status
+- Each issue must have: title, description (optional), labels, assignee, estimate, status
 
 ### Workflow
 1. Create or update an issue
 2. Add it to the appropriate Project board
 3. Move through columns (Backlog → In Progress → In Review → Done)
-4. Link the issue in the PR
 
 ### Issue Template (`.github/ISSUE_TEMPLATE/feature.yml`)
 ```yaml
 name: Feature request
 description: Suggest an idea for this project
-title: "feat: "
+title: "Feature Request"
 labels: [feat]
 body: [description] (optional)
+estimate: s
 ```
 
 ## 6. Sprint Planning & Retrospective (Notion)
