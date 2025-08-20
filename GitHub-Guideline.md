@@ -166,8 +166,6 @@ size: s
 - Enforce linear history (squash & merge preferred)
 - Disallow direct pushes to prod
 
----
-
 ## 9. TL;DR
 
 - Branch: `type/scope/short-desc`
