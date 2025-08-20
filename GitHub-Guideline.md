@@ -112,17 +112,17 @@ body: [description] (optional)
 - Risks & dependencies
 
 ### During Sprint
-- Daily async updates → blockers, progress
 - Keep GitHub Project statuses accurate
 
 ### Retrospective
+- What went wrong
 - What went well
-- What didn’t go well
-- Action items (owner + due date)
-- Metrics (throughput, carryover, build health)
+- What we have done
+- What we will do next
+- What can be improved
 
 ### Notion Template
-# Sprint N (YYYY-MM-DD → YYYY-MM-DD)
+# Sprint #N (DD MM → DD MM)
 
 ## Goal
 - Define the main goal of the sprint in 1–2 sentences
