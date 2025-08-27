@@ -32,7 +32,6 @@ A concise guide for structure, formatting, and PR workflow.
       services/
       index.ts
   /lib                 # Shared libraries (API client, validation schema)
-  /utils               # Small generic helpers (formatters, constants)
   /types               # Global TypeScript types
   /config              # Runtime config, env guards
 
@@ -42,9 +41,6 @@ public/                # Public static assets
 ### Rules
 - **`/app`** is the single entrypoint — only global providers, layouts, and routing logic go here.  
 - **Components** live in `/components` if they’re reusable, or inside `/features/<feature>/components` if they’re specific.  
-- **`/lib` vs `/utils`**:
-  - `/utils`: simple helpers like `formatDate`, `debounce`, constants.
-  - `/lib`: bigger shared modules (API client, auth helpers, validation).  
 - **Absolute imports**: use `@/` alias via `tsconfig.json`.
 
 ---
