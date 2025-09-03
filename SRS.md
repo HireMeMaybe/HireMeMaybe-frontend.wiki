@@ -209,15 +209,12 @@ The platform will operate in the following environment:
 ### 2.7. Assumptions and Dependencies
 
 #### Assumptions
-- KU will provide access to authentication systems
 - Companies will comply with job posting policies
 - Students will provide accurate profile information
 - Adequate technical infrastructure will be available
 
 #### Dependencies
-- University IT support and cooperation
 - Reliable internet connectivity
-- Email service availability
 - Student and company participation in the platform
 
 ## 3. System Features and Functional Requirements
@@ -409,17 +406,16 @@ The system shall support:
 
 | ID | Requirement |
 |---|---|
-| NFR-04 | The system SHALL support at least 500 concurrent users during normal operations. |
-| NFR-05 | The system SHALL support at least 1,000 concurrent users during peak periods. |
-| NFR-06 | The system SHALL process at least 50 job applications per minute during peak periods. |
+| NFR-04 | The system SHALL support at least 100 concurrent users during normal operations. |
+| NFR-05 | The system SHALL support at least 200 concurrent users during peak periods. |
 
 #### 5.1.3. Scalability
 
 | ID | Requirement |
 |---|---|
-| NFR-07 | The system SHALL be designed to scale to support 10,000 registered CPSK students. |
+| NFR-07 | The system SHALL be designed to scale to support 3,000 registered CPSK students. |
 | NFR-08 | The system SHALL support at least 1,000 registered companies. |
-| NFR-09 | The system SHALL support at least 5,000 active job postings. |
+| NFR-09 | The system SHALL support at least 2,000 active job postings. |
 
 ### 5.2. Security Requirements
 
@@ -428,7 +424,6 @@ The system shall support:
 | ID | Requirement |
 |---|---|
 | NFR-10 | The system SHALL implement secure authentication mechanisms. |
-| NFR-11 | The system SHALL enforce strong password policies. |
 | NFR-12 | The system SHALL implement role-based access control. |
 | NFR-13 | The system SHALL maintain detailed access logs. |
 
@@ -438,7 +433,6 @@ The system shall support:
 |---|---|
 | NFR-14 | The system SHALL encrypt sensitive data at rest and in transit. |
 | NFR-15 | The system SHALL implement secure data storage practices. |
-| NFR-16 | The system SHALL provide data backup and recovery mechanisms. |
 
 ### 5.3. Reliability and Availability
 
@@ -446,15 +440,12 @@ The system shall support:
 |---|---|
 | NFR-17 | The system SHALL maintain 99% availability during standard operating hours. |
 | NFR-18 | The system SHALL implement fault tolerance mechanisms. |
-| NFR-19 | The system SHALL provide automated backup procedures. |
 
 ### 5.4. Usability and Accessibility
 
 | ID | Requirement |
 |---|---|
 | NFR-20 | The system SHALL provide an intuitive and user-friendly interface. |
-| NFR-21 | The system SHALL implement responsive design for various devices. |
-| NFR-22 | The system SHALL comply with accessibility standards (WCAG 2.1). |
 | NFR-23 | The system SHALL provide context-sensitive help and guidance. |
 
 ### 5.5. Maintainability and Portability
@@ -466,22 +457,6 @@ The system shall support:
 | NFR-26 | The system SHALL implement automated testing with adequate code coverage. |
 
 ## 6. Other Requirements
-
-### 6.1. Legal and Compliance Requirements
-
-The system shall comply with:
-- Thai data protection regulations
-- Kasetsart University IT policies
-- Student privacy requirements
-- Employment law regulations
-
-### 6.2. Training Requirements
-
-The system shall include provisions for:
-- Administrator training on system management
-- User training materials and documentation
-- Online help and tutorial systems
-- Train-the-trainer programs for university staff
 
 ### 6.3. Implementation Timeline
 
