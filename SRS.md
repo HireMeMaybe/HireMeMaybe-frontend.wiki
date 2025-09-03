@@ -53,8 +53,6 @@ This document follows these conventions:
 |------|-------------|
 | SHALL | Refers to a mandatory requirement that must be fulfilled during development |
 | SHOULD | Indicates a desirable requirement that should be implemented if resources permit |
-| MAY | Refers to an optional requirement that could be implemented in future phases |
-| TBD | To Be Determined, indicates information that is not yet available |
 
 Requirements are categorized as follows:
 
@@ -74,10 +72,8 @@ This document is intended for the following stakeholders:
 |------------|------|
 | Kasetsart University Administration | Officials who will review and approve the requirements |
 | SKE and CPE Department Staff | Academic department representatives |
-| Development Team | The 4-person team who will design and implement the system |
 | CPSK Students | Primary end users of the system |
 | Corporate Partners | Companies who will post job opportunities |
-| System Administrators | Who will maintain and support the system |
 
 ### 1.4. Project Scope
 
@@ -93,7 +89,7 @@ The platform will include the following key components:
 - **Verification and Trust System**: Admin verification for companies and reporting mechanisms
 - **Search and Filter System**: Advanced filtering by technical specializations, location, salary, and other criteria
 - **Application Management**: Job application tracking and history
-- **Administrative Tools**: User management, content moderation, and system monitoring
+- **Administrative Tools**: User management, content moderation
 
 #### Out of Scope
 
@@ -121,10 +117,7 @@ This SRS is based on the following documents and sources:
 
 The HireMeMaybe platform is a new web-based system designed specifically for Kasetsart University's CPSK students. It operates as a standalone system that interfaces with:
 
-- Kasetsart University's authentication systems
-- Email services for notifications
-- Company verification databases
-- Student information systems
+- Google OAuth2 server
 
 ### 2.2. Product Functions
 
@@ -140,7 +133,6 @@ The HireMeMaybe platform will provide the following major functions:
    - Job creation and publishing by verified companies
    - Job classification by technical fields (frontend, backend, AI/ML, etc.)
    - Job search and filtering capabilities
-   - Job status management
 
 3. **Company Verification and Profiles**
    - Company verification process
@@ -150,13 +142,11 @@ The HireMeMaybe platform will provide the following major functions:
 4. **Application Management**
    - Job application submission
    - Application tracking and history
-   - Status updates and notifications
 
 5. **Administrative Functions**
    - User management and verification
    - Content moderation
-   - System monitoring and reporting
-   - Job posting approval
+   - Evaluate report
 
 ### 2.3. User Classes, Characteristics, and Needs
 
@@ -175,7 +165,7 @@ The platform will serve the following user classes:
 #### 3. Administrators
 - **Characteristics**: KU staff responsible for platform management
 - **Technical Skills**: System administration and moderation capabilities
-- **Primary Needs**: User verification, content moderation, system monitoring
+- **Primary Needs**: Company verification, content moderation
 
 #### 4. Visitors
 - **Characteristics**: KU organization members with @ku.th email
@@ -188,61 +178,33 @@ The platform will operate in the following environment:
 
 #### Technical Environment
 - Web-based application accessible via standard browsers
-- Responsive design for desktop, tablet, and mobile access
-- Hosting on reliable cloud infrastructure or university servers
+- Hosting on reliable cloud infrastructure
 
 #### Hardware Environment
 - Standard web servers capable of handling concurrent users
 - Database servers for user and job data storage
-- Backup and disaster recovery systems
 
 #### Software Environment
 - Modern web technologies and frameworks
 - Relational database management system
-- Email service integration
-- Security frameworks for authentication and authorization
 
 #### User Environment
-- Various devices including desktops, laptops, tablets, smartphones
 - Different browsers and operating systems
 - University network and external internet connections
 
 ### 2.5. Design and Implementation Constraints
 
 #### Technical Constraints
-- Must integrate with KU's existing authentication systems
-- Must support @ku.th email verification
+- Must support @ku.th email verification for CPSK student
+- Must support verification via Google OAuth2 for company
 - Must be accessible via standard web browsers
 - Must function on university network infrastructure
-
-#### Regulatory Constraints
-- Must comply with Thai data privacy regulations
-- Must adhere to university IT policies
-- Must support student data protection requirements
 
 #### Business Constraints
 - 12-week development timeline
 - 1 million THB budget constraint
 - 4-person development team limitation
 - Agile development methodology
-
-### 2.6. User Documentation
-
-The following user documentation will be developed:
-
-#### Online Help System
-- Context-sensitive help for all functions
-- Frequently Asked Questions (FAQs)
-
-#### User Manuals
-- CPSK Student User Guide
-- Company User Guide
-- Administrator User Guide
-
-#### Training Materials
-- Video tutorials
-- Quick reference guides
-- System demonstration materials
 
 ### 2.7. Assumptions and Dependencies
 
