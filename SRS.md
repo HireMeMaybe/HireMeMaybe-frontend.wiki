@@ -206,7 +206,7 @@ The platform will operate in the following environment:
 - 4-person development team limitation
 - Agile development methodology
 
-### 2.7. Assumptions and Dependencies
+### 2.6. Assumptions and Dependencies
 
 #### Assumptions
 - Companies will comply with job posting policies
@@ -413,9 +413,9 @@ The system shall support:
 
 | ID | Requirement |
 |---|---|
-| NFR-07 | The system SHALL be designed to scale to support 3,000 registered CPSK students. |
-| NFR-08 | The system SHALL support at least 1,000 registered companies. |
-| NFR-09 | The system SHALL support at least 2,000 active job postings. |
+| NFR-06 | The system SHALL be designed to scale to support 3,000 registered CPSK students. |
+| NFR-07 | The system SHALL support at least 1,000 registered companies. |
+| NFR-08 | The system SHALL support at least 2,000 active job postings. |
 
 ### 5.2. Security Requirements
 
@@ -423,42 +423,42 @@ The system shall support:
 
 | ID | Requirement |
 |---|---|
-| NFR-10 | The system SHALL implement secure authentication mechanisms. |
-| NFR-12 | The system SHALL implement role-based access control. |
-| NFR-13 | The system SHALL maintain detailed access logs. |
+| NFR-09 | The system SHALL implement secure authentication mechanisms. |
+| NFR-10 | The system SHALL implement role-based access control. |
+| NFR-11 | The system SHALL maintain detailed access logs. |
 
 #### 5.2.2. Data Protection
 
 | ID | Requirement |
 |---|---|
-| NFR-14 | The system SHALL encrypt sensitive data at rest and in transit. |
-| NFR-15 | The system SHALL implement secure data storage practices. |
+| NFR-12 | The system SHALL encrypt sensitive data at rest and in transit. |
+| NFR-13 | The system SHALL implement secure data storage practices. |
 
 ### 5.3. Reliability and Availability
 
 | ID | Requirement |
 |---|---|
-| NFR-17 | The system SHALL maintain 99% availability during standard operating hours. |
-| NFR-18 | The system SHALL implement fault tolerance mechanisms. |
+| NFR-14 | The system SHALL maintain 99% availability during standard operating hours. |
+| NFR-15 | The system SHALL implement fault tolerance mechanisms. |
 
 ### 5.4. Usability and Accessibility
 
 | ID | Requirement |
 |---|---|
-| NFR-20 | The system SHALL provide an intuitive and user-friendly interface. |
-| NFR-23 | The system SHALL provide context-sensitive help and guidance. |
+| NFR-16 | The system SHALL provide an intuitive and user-friendly interface. |
+| NFR-17 | The system SHALL provide context-sensitive help and guidance. |
 
 ### 5.5. Maintainability and Portability
 
 | ID | Requirement |
 |---|---|
-| NFR-24 | The system SHALL be designed with modular architecture for easy maintenance. |
-| NFR-25 | The system SHALL include comprehensive documentation. |
-| NFR-26 | The system SHALL implement automated testing with adequate code coverage. |
+| NFR-18 | The system SHALL be designed with modular architecture for easy maintenance. |
+| NFR-19 | The system SHALL include comprehensive documentation. |
+| NFR-20 | The system SHALL implement automated testing with adequate code coverage. |
 
 ## 6. Other Requirements
 
-### 6.3. Implementation Timeline
+### 6.1. Implementation Timeline
 
 The system development shall follow this timeline:
 - Week 1-3: Planning and requirements finalization
@@ -469,18 +469,6 @@ The system development shall follow this timeline:
 - Week 8: Application management
 - Week 9-10: Admin features and testing
 - Week 10-11: Final testing and deployment preparation
-
-### 6.4. Budget Constraints
-
-The total project budget is limited to 1 million Thai Baht, allocated as follows:
-- UI/UX Design: 120,000 THB (12%)
-- Frontend Development: 300,000 THB (30%)
-- Backend Development: 250,000 THB (25%)
-- Admin & Verification Tools: 100,000 THB (10%)
-- Testing & Quality Assurance: 50,000 THB (5%)
-- Project Management & Documentation: 60,000 THB (6%)
-- Marketing & Promotion: 30,000 THB (3%)
-- Contingency: 90,000 THB (9%)
 
 ---
 
