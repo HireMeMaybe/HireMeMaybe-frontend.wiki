@@ -267,86 +267,69 @@ The following user documentation will be developed:
 | ID | Requirement |
 |---|---|
 | FR-01 | The system SHALL provide a self-registration process for CPSK students using @ku.th email addresses. |
-| FR-02 | The system SHALL verify student email addresses through email confirmation. |
-| FR-03 | The system SHALL collect the following information from students: name, student ID, program (SKE/CPE), graduation year, email, phone number, skills, interests, and career preferences. |
-| FR-04 | The system SHALL allow students to upload resumes/CVs in PDF or DOCX format. |
-| FR-05 | The system SHALL provide a profile completion wizard to guide students through profile creation. |
-| FR-06 | The system SHALL allow students to set job preferences including job type, location, salary expectations, and technical specializations. |
-| FR-07 | The system SHALL allow students to edit and update their profiles at any time. |
-| FR-08 | The system SHALL provide privacy controls for profile visibility. |
-| FR-09 | The system SHALL generate shareable profile URLs for students. |
+| FR-02 | The system SHALL collect the following information from students: firstname, lastname, program (SKE/CPE), year, email, phone number, resume, and soft skills. |
+| FR-03 | The system SHALL allow students to upload resumes/CVs in PDF format. |
+| FR-04 | The system SHALL allow students to edit and update their profiles at any time. |
 
 #### 3.1.2. Company Registration and Profile Management
 
 | ID | Requirement |
 |---|---|
-| FR-10 | The system SHALL provide a registration process for companies including company name, contact information, industry, and company size. |
-| FR-11 | The system SHALL require company verification through submitted documentation. |
-| FR-12 | The system SHALL allow companies to create detailed profile pages with logo, banner, description, and company culture information. |
-| FR-13 | The system SHALL provide a dashboard for companies to manage job postings and view applicants. |
-| FR-14 | The system SHALL display verified company badges for trusted employers. |
-| FR-15 | The system SHALL allow companies to upload supplementary documents for verification. |
+| FR-05 | The system SHALL provide a registration process for companies including company logo, company banner, company name, email, phone number, industry, and company size. |
+| FR-06 | The system SHALL require company verification. |
+| FR-07 | The system SHALL provide a dashboard for companies to manage company verification, reports, job postings, and users. |
 
 #### 3.1.3. Visitor Access
 
 | ID | Requirement |
 |---|---|
-| FR-16 | The system SHALL allow visitors with @ku.th email addresses to browse job listings. |
-| FR-17 | The system SHALL restrict visitor access to browsing only (no application capabilities). |
-| FR-18 | The system SHALL provide visitor registration for enhanced browsing features. |
+| FR-08 | The system SHALL allow visitors with @ku.th email addresses to browse job listings. |
+| FR-09 | The system SHALL restrict visitor access to browsing only (no application capabilities). |
 
 #### 3.1.4. Administrator User Management
 
 | ID | Requirement |
 |---|---|
-| FR-19 | The system SHALL provide administrative interfaces for user management. |
-| FR-20 | The system SHALL allow administrators to verify company registrations. |
-| FR-21 | The system SHALL provide tools for content moderation and job posting approval. |
-| FR-22 | The system SHALL maintain audit logs of administrative actions. |
-| FR-23 | The system SHALL allow administrators to manage system settings and configurations. |
+| FR-10 | The system SHALL provide administrative interfaces for user management. |
+| FR-11 | The system SHALL allow administrators to verify company registrations. |
+| FR-12 | The system SHALL provide tools for content moderation. |
 
 #### 3.1.5. Authentication and Authorization
 
 | ID | Requirement |
 |---|---|
-| FR-24 | The system SHALL implement secure authentication with username/password and email verification. |
-| FR-25 | The system SHALL enforce strong password policies. |
-| FR-26 | The system SHALL implement role-based access control for different user types. |
-| FR-27 | The system SHALL provide session management with appropriate timeout settings. |
-| FR-28 | The system SHALL maintain access logs for security monitoring. |
+| FR-13 | The system SHALL implement authentication with username/password for Admin. |
+| FR-14 | The system SHALL implement Google OAuth for CPSK, Company, and Visitor. |
+| FR-15 | The system SHALL implement role-based access control for different user types. |
+| FR-16 | The system SHALL provide session management with appropriate timeout settings. |
 
 ### 3.2. Job Posting and Management
 
-#### 3.2.1. Job Creation and Publishing
+#### 3.2.1. Job Creation, Editing, and Publishing
 
 | ID | Requirement |
 |---|---|
-| FR-29 | The system SHALL provide a structured job posting form for companies. |
-| FR-30 | The system SHALL support job categorization by technical fields (frontend, backend, AI/ML, cybersecurity, data science, DevOps, etc.). |
-| FR-31 | The system SHALL allow specification of job requirements including skills, experience level, education, and qualifications. |
-| FR-32 | The system SHALL support different job types (internship, full-time, part-time). |
-| FR-33 | The system SHALL allow companies to set application deadlines and job posting expiration dates. |
-| FR-34 | The system SHALL require admin approval for job postings before publication. |
+| FR-17 | The system SHALL provide a structured job posting form for companies. |
+| FR-18 | The system SHALL allow specification of job details, including opening position name, description of position, requirements, location, job type, salary(optional), experience level, tags, and other requirements. |
+| FR-19 | The system SHALL support different job types (internship, full-time, part-time). |
+| FR-20 | The system SHALL allow companies to set application deadlines and job posting expiration dates. |
 
 #### 3.2.2. Job Search and Filtering
 
 | ID | Requirement |
 |---|---|
-| FR-35 | The system SHALL provide a comprehensive search interface for job seekers. |
-| FR-36 | The system SHALL support filtering by technical categories, location, salary, job type, and company. |
-| FR-37 | The system SHALL provide keyword search functionality across job titles and descriptions. |
-| FR-38 | The system SHALL display search results with relevant job information and company details. |
-| FR-39 | The system SHALL allow users to save searches and job listings. |
+| FR-21 | The system SHALL provide a search interface for job seekers. |
+| FR-22 | The system SHALL support filtering by job type, tags, salary, experience level, company, industry, date posted, and location. |
+| FR-23 | The system SHALL provide keyword search functionality across opening position name. |
+| FR-24 | The system SHALL display search results with relevant job posts. |
 
 #### 3.2.3. Job Application Process
 
 | ID | Requirement |
 |---|---|
-| FR-40 | The system SHALL allow CPSK students to apply for jobs through the platform. |
-| FR-41 | The system SHALL provide an application form with resume attachment capability. |
-| FR-42 | The system SHALL allow students to include cover letters with applications. |
-| FR-43 | The system SHALL track application status and provide updates to students. |
-| FR-44 | The system SHALL notify companies of new applications. |
+| FR-25 | The system SHALL allow CPSK to apply for jobs through the platform. |
+| FR-26 | The system SHALL provide an application form with resume attachment capability. |
+| FR-27 | The system SHALL show job applications for companies. |
 
 #### 3.2.4. Application History and Tracking
 
