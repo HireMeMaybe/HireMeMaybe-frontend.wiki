@@ -388,56 +388,46 @@ The following user documentation will be developed:
 
 The system shall provide user interfaces for the following user types:
 
-#### 1. CPSK Students
+#### 1. CPSK
 - Registration and profile management interface
 - Job search and application interface
-- Dashboard for tracking applications and saved jobs
-- Notification and messaging interface
+- History job application interface
 
-#### 2. Companies
+#### 2. Company
 - Registration and company profile management interface
 - Job posting and management interface
 - Applicant review and management interface
-- Company dashboard for analytics
 
-#### 3. Administrators
-- User management interface
-- Content moderation interface
-- System monitoring and reporting interface
-- Configuration management interface
+#### 3. Administrator
+- Company management interface
+- Review management interface
+- Job postings management interface
+- CPSK management interface
 
 #### 4. Visitors
 - Job browsing interface
 - Company profile viewing interface
-- Registration prompts for enhanced features
 
 All user interfaces shall adhere to the following requirements:
-- Responsive design for desktop and mobile devices
-- Consistent navigation and design patterns
-- Accessibility compliance (WCAG 2.1)
-- Context-sensitive help and guidance
+- Responsive design for desktop
 
 ### 4.2. Hardware Interfaces
 
 The system shall interface with:
 - Web servers for application hosting
 - Database servers for data storage
-- Email servers for notification delivery
-- Backup systems for data protection
 
 ### 4.3. Software Interfaces
 
 The system shall interface with:
-- Kasetsart University authentication systems
-- Email service providers
+- Google OAuth authentication systems
 - File storage systems for document management
 - Web browsers for client access
 
 ### 4.4. Communications Interfaces
 
 The system shall support:
-- HTTP/HTTPS for web communications
-- SMTP for email delivery
+- HTTPS for web communications
 - JSON for data exchange
 - RESTful APIs for system integration
 
