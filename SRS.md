@@ -313,32 +313,32 @@ The following user documentation will be developed:
 | FR-18 | The system SHALL allow specification of job details, including opening position name, description of position, requirements, location, job type, salary(optional), experience level, tags, and other requirements. |
 | FR-19 | The system SHALL support different job types (internship, full-time, part-time). |
 | FR-20 | The system SHALL allow companies to set application deadlines and job posting expiration dates. |
+| FR-21 | The system SHALL allow companies to edit application information. |
 
 #### 3.2.2. Job Search and Filtering
 
 | ID | Requirement |
 |---|---|
-| FR-21 | The system SHALL provide a search interface for job seekers. |
-| FR-22 | The system SHALL support filtering by job type, tags, salary, experience level, company, industry, date posted, and location. |
-| FR-23 | The system SHALL provide keyword search functionality across opening position name. |
-| FR-24 | The system SHALL display search results with relevant job posts. |
+| FR-22 | The system SHALL provide a search interface for job seekers. |
+| FR-23 | The system SHALL support filtering by job type, tags, salary, experience level, company, industry, date posted, and location. |
+| FR-24 | The system SHALL provide keyword search functionality across opening position name. |
+| FR-25 | The system SHALL display search results with relevant job posts. |
 
 #### 3.2.3. Job Application Process
 
 | ID | Requirement |
 |---|---|
-| FR-25 | The system SHALL allow CPSK to apply for jobs through the platform. |
-| FR-26 | The system SHALL provide an application form with resume attachment capability. |
-| FR-27 | The system SHALL show job applications for companies. |
+| FR-26 | The system SHALL allow CPSK to apply for jobs through the platform. |
+| FR-27 | The system SHALL provide an application form with resume attachment capability. |
+| FR-28 | The system SHALL show job applications for Company. |
 
-#### 3.2.4. Application History and Tracking
+#### 3.2.4. Application History
 
 | ID | Requirement |
 |---|---|
-| FR-45 | The system SHALL maintain a history of job applications for each student. |
-| FR-46 | The system SHALL provide application status tracking (submitted, reviewed, accepted, rejected). |
-| FR-47 | The system SHALL allow students to view and manage their application history. |
-| FR-48 | The system SHALL provide companies with applicant management tools. |
+| FR-29 | The system SHALL maintain a history of job applications for each CPSK. |
+| FR-30 | The system SHALL allow CPSK to view their application history. |
+| FR-31 | The system SHALL allow Company to view their applicants. |
 
 ### 3.3. Company Profile and Verification System
 
@@ -346,21 +346,18 @@ The following user documentation will be developed:
 
 | ID | Requirement |
 |---|---|
-| FR-49 | The system SHALL provide dedicated profile pages for each registered company. |
-| FR-50 | The system SHALL allow companies to upload logos, banners, and company images. |
-| FR-51 | The system SHALL display company information including description, size, industry, and location. |
-| FR-52 | The system SHALL show all active job postings from each company on their profile page. |
-| FR-53 | The system SHALL provide contact information and social media links for companies. |
+| FR-32 | The system SHALL provide profile pages for each registered company. |
+| FR-33 | The system SHALL allow companies to upload logos and banners. |
+| FR-34 | The system SHALL display company information including logo, banner, company name, description, email, phone number, size, and industry. |
+| FR-35 | The system SHALL show all active job postings from each company on their profile page. |
 
 #### 3.3.2. Verification and Trust System
 
 | ID | Requirement |
 |---|---|
-| FR-54 | The system SHALL implement a company verification process requiring documentation submission. |
-| FR-55 | The system SHALL allow administrators to review and approve company verifications. |
-| FR-56 | The system SHALL display verification badges for approved companies. |
-| FR-57 | The system SHALL provide a reporting system for users to flag suspicious activities. |
-| FR-58 | The system SHALL allow administrators to investigate and respond to reports. |
+| FR-36 | The system SHALL allow administrators to review and approve company verifications. |
+| FR-37 | The system SHALL provide a reporting system for users to flag suspicious job postings and CPSK. |
+| FR-38 | The system SHALL allow administrators to investigate and respond to reports. |
 
 ### 3.4. Administrative Functions
 
@@ -368,48 +365,22 @@ The following user documentation will be developed:
 
 | ID | Requirement |
 |---|---|
-| FR-59 | The system SHALL provide comprehensive user management tools for administrators. |
-| FR-60 | The system SHALL allow administrators to view, edit, and manage user accounts. |
-| FR-61 | The system SHALL provide tools for user verification and account activation. |
-| FR-62 | The system SHALL allow administrators to suspend or deactivate problematic accounts. |
+| FR-39 | The system SHALL provide user management tools for administrators. |
+| FR-40 | The system SHALL allow administrators to view and manage user accounts. |
+| FR-41 | The system SHALL allow administrators to suspend or deactivate problematic accounts. |
 
 #### 3.4.2. Content Moderation
 
 | ID | Requirement |
 |---|---|
-| FR-63 | The system SHALL provide tools for moderating job postings and user content. |
-| FR-64 | The system SHALL require administrative approval for new job postings. |
-| FR-65 | The system SHALL allow administrators to edit or remove inappropriate content. |
-| FR-66 | The system SHALL maintain logs of all moderation activities. |
+| FR-42 | The system SHALL provide tools for moderating job postings. |
+| FR-43 | The system SHALL allow administrators to edit inappropriate content. |
 
 #### 3.4.3. System Monitoring and Reporting
 
 | ID | Requirement |
 |---|---|
-| FR-67 | The system SHALL provide administrative dashboards for system monitoring. |
-| FR-68 | The system SHALL generate reports on user registrations, job postings, and applications. |
-| FR-69 | The system SHALL provide analytics on system usage and performance. |
-| FR-70 | The system SHALL allow administrators to export data for analysis. |
-
-### 3.5. Notification System
-
-#### 3.5.1. Email Notifications
-
-| ID | Requirement |
-|---|---|
-| FR-71 | The system SHALL send email notifications for important events and updates. |
-| FR-72 | The system SHALL support customizable email templates. |
-| FR-73 | The system SHALL allow users to configure notification preferences. |
-| FR-74 | The system SHALL send notifications for application status changes. |
-
-#### 3.5.2. In-App Notifications
-
-| ID | Requirement |
-|---|---|
-| FR-75 | The system SHALL provide an in-app notification system. |
-| FR-76 | The system SHALL display real-time notifications for important events. |
-| FR-77 | The system SHALL maintain a notification history for users. |
-| FR-78 | The system SHALL allow users to manage and clear notifications. |
+| FR-43 | The system SHALL provide administrative dashboards for system monitoring. |
 
 ## 4. External Interface Requirements
 
