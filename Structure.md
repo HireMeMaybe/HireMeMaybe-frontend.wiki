@@ -1,32 +1,32 @@
 # HireMeMaybe Frontend Artifact
 
 ## Topics
-- Artifact
-- Artifact Guidelines and Checkpoints
+- Overview
+- Guidelines and Checkpoints
 - Template
 - Example
-- Report
+- Build & Validation Process 
 
-## Artifact
+## Overview
 **Purpose.** Capture how the HireMeMaybe frontend is structured so each role understands where information lives and how to extend it responsibly.
 
 **Context.** The application is a Next.js 15 App Router project (React 19) that serves multiple audiences (visitors, CPSK candidates, companies, and admins). Domain logic is grouped by feature boundaries under `src/features`, while `src/app` provides route-level orchestration, `src/components` holds shared UI primitives, and `src/lib` centralizes services, utilities, and validation.
 
 **Information sets.**
 
-| Artifact set | Description | Key contents |
+| Module group | Description | Key contents |
 | --- | --- | --- |
 | App routes | Route handlers and layouts that wire features into the Next.js App Router. | `src/app/*` |
 | Feature modules | Domain-specific UI, hooks, and server helpers scoped per audience or flow. | `src/features/<domain>/{components,hooks,server}` |
-| Shared components | Reusable visual primitives (Button, Dialogs, Icons) and modal shells. | `src/components/ui`, `src/components/modals`, `src/components/icons` |
+| Shared components | Reusable visual primitives (Button, Dialogs, Icons) and modal shells. | `src/components/ui`, `src/components/modals` |
 | Service layer | Typed wrappers around backend APIs, implemented on top of a shared client. | `src/lib/services/*.ts`, `src/lib/services/api-client.ts` |
 | Utilities & types | Cross-cutting helpers and TypeScript models consumed across features. | `src/lib/utils`, `src/lib/validations`, `src/types` |
 | Styling & configuration | Design tokens, Tailwind theme, environment, build and lint tooling. | `src/app/globals.css`, `.env`, `package.json`, `tailwind` config |
 
 Each feature owns the artifacts it produces but relies on shared services and components to avoid duplication. Example: the company profile experience renders job postings using `src/features/company-profile/components/JobCard.tsx`, but the data contract originates in the service layer (`src/lib/services/job.service.ts`) and shared types (`src/types/company.ts`).
 
-## Artifact Guidelines and Checkpoints
-The table below captures how to create, evaluate, and maintain high-quality artifacts in this codebase.
+## Guidelines and Checkpoints
+The table below captures how to create, evaluate, and maintain code in this codebase.
 
 | Guideline | Checkpoints | Supporting artifacts |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ src/features/<domain>/
 
 These examples cover component composition, data normalization, stateful hooks, and utility artifacts that other roles can reference as working patterns.
 
-## Report
+## Build & Validation Process 
 - Run `npm run lint` to enforce lint and formatting baselines before merging. This catches deviations from shared component and hook patterns.
 - Use `npm run build` to validate the Next.js compilation pipeline and route-level data dependencies.
 - For governance-oriented snapshots, execute `npm run sonar` (with the accompanying Docker compose file) or `npm run sonar:cloud` to push metrics to SonarQube/SonarCloud.
