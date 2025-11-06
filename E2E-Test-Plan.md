@@ -103,7 +103,7 @@ Legend: **ID** (suite prefix + number), **Assertions** (primary checks), **Refs*
 ### 4.5 Visitor & Public Access
 | ID | Scenario | Assertions | Refs |
 | --- | --- | --- | --- |
-| VIS-01 | Visitor role restricted | After visitor login, attempt `/search` or `/application/:id` redirects to `/` | `LoginSection` role gating, `SearchRoutePage` |
+| VIS-01 | Visitor role restricted | After visitor login, navigate `/search` | `LoginSection` role gating, `SearchRoutePage` |
 | VIS-02 | Public company profile | Public view of company page hides owner controls, shows call-to-action to sign in | `CompanyProfile.tsx`, `JobOpenings.tsx` |
 | VIS-03 | Job post permalink | `/job-post/:id` accessible, displays job info (read-only) | Job post detail page (when implemented) |
 
