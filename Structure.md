@@ -48,8 +48,6 @@ src/features/<domain>/
     <FeatureComponent>.tsx        # UI, marks "use client" only when needed
   hooks/
     use<FeatureAction>.ts         # Client-side state & mutations
-  server/
-    get<FeatureData>.ts           # Route data loaders (async)
 ```
 
 1. Define or reuse types in `src/types`. Keep DTOs close to the domain (e.g., `src/types/job.ts` for hiring flows).
