@@ -7,7 +7,7 @@
 
 **Success looks like:**
 - 100% of smoke scenarios pass on every merge to `develop` and `main`.
-- Role-specific suites (CPSK, Company, Admin) run nightly or on-demand with <15 min cycle time.
+- Role-specific suites (CPSK, Company, Admin, Visitor) run nightly or on-demand with <15 min cycle time.
 - Failures surface actionable diagnostics (screenshots, network traces, console logs).
 
 ## 2. Tooling & Infrastructure
