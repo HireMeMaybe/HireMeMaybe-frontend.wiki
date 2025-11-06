@@ -1,4 +1,4 @@
-# HireMeMaybe Frontend Artifact
+# HireMeMaybe Frontend Architecture
 
 ## Topics
 - Overview
