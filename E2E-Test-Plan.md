@@ -115,12 +115,7 @@ Legend: **ID** (suite prefix + number), **Assertions** (primary checks), **Refs*
 | NEG-03 | File upload failures | Simulate 413/500 on resume upload, ensure warning surfaced (`useFormSubmission`) | `useFormSubmission.ts`, `useResumeUpload.ts` |
 | NEG-04 | Offline or backend down | Mock backend failure (Playwright route abort), app shows fallback error states | Various |
 
-## 5. Data Reset & Environment Hygiene
-- Provide an API teardown (`DELETE /testing/reset`) or SQL script to remove seeded users, companies, job posts, and applications after each suite.
-- When reset endpoint unavailable, namespace entities with a timestamp (e.g., `E2E Company ${Date.now()}`) and run background cleanup job daily.
-- Clean up uploaded assets (logos, resumes) via backend delete calls to avoid storage bloat.
-
-## 6. Automation Backlog & Ordering
+## 5. Automation Backlog & Ordering
 1. **Smoke pack** (SMK-01..03) – unblock CI visibility.
 2. **CPSK happy path** (CPSK-01..04, CPSK-06) – highest external impact.
 3. **Company happy path** (CMP-01..06) – ensures supply side remains healthy.
@@ -128,11 +123,3 @@ Legend: **ID** (suite prefix + number), **Assertions** (primary checks), **Refs*
 5. Remaining negative tests + visitor scenarios.
 
 Track coverage using Playwright tags (`test.describe.configure({ tag: '@cpsk' })`) and report per suite.
-
-## 7. Ownership & Maintenance
-- Assign a test owner per suite (CPSK, Company, Admin) responsible for keeping fixtures current with API changes.
-- Any feature PR touching referenced files (e.g., `SearchPage.tsx`, `JobService`) must update or add e2e tests before merge.
-- Review the plan quarterly to incorporate new routes or retire deprecated flows.
-
----
-**Next steps:** scaffold Playwright (`npx playwright init`), implement seed/reset helpers, and land the smoke pack with stubbed OAuth to establish the testing baseline.
