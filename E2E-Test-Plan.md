@@ -94,10 +94,10 @@ Legend: **ID** (suite prefix + number), **Assertions** (primary checks), **Refs*
 | --- | --- | --- | --- |
 | ADM-01 | Admin login/logout | `/admin/login` authenticates via `useAdminAuth`, localStorage token stored, redirected to dashboard | `src/app/admin/login/page.tsx`, `AdminAuthContext.tsx` |
 | ADM-02 | Dashboard stats | `/admin/dashboard` loads metrics via `useAdminData`, cards render values | `DashboardStats.tsx`, `useAdminData.ts` |
-| ADM-03 | Company verification workflow | `/admin/company-verification` lists pending companies, approve/deny updates status, company profile reflects change | `CompanyVerificationPage.tsx`, `useCompanyVerification.ts` |
-| ADM-04 | Manage job posts | `/admin/manage-job-posts` shows list, toggles status or deletes job, confirm job removed from `/search` | `ManageJobPostsPage.tsx`, `useJobPosts.ts` |
-| ADM-05 | Manage CPSK accounts | Approve/ban candidate, check search/history access adjusts accordingly | `ManageCPSKPage.tsx`, `useCPSK.ts` |
-| ADM-06 | Visitor reports | `/admin/visitor-reports` renders table, filtering works (`useVisitorReports.ts`) | `VisitorReportsPage.tsx` |
+| ADM-03 | Company verification workflow | `/admin/company-verification` lists unverified companies, reconsider updates status, company profile reflects change | `CompanyVerificationPage.tsx`, `useCompanyVerification.ts` |
+| ADM-04 | Manage job posts | `/admin/manage-job-posts` shows list, views or deletes job, confirm job removed from `/search` | `ManageJobPostsPage.tsx`, `useJobPosts.ts` |
+| ADM-05 | Manage CPSK accounts | Suspend/ban accounts, Unsuspend/Unban accounts | `ManageCPSKPage.tsx`, `useCPSK.ts` |
+| ADM-06 | Visitor reports | `/admin/visitor-reports` renders table(`useVisitorReports.ts`) | `VisitorReportsPage.tsx` |
 | ADM-07 | Auth guard enforced | Visiting admin pages without token redirects to `/admin/login` (`AdminAuthGuard`) | `AdminAuthGuard.tsx` |
 
 ### 4.5 Visitor & Public Access
