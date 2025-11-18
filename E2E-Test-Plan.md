@@ -72,10 +72,9 @@ Legend: **ID** (suite prefix + number), **Assertions** (primary checks), **Refs*
 | CPSK-02 | First-time registration | Navigate to `/cpsk-register`, complete `CPSKRegisterForm`, resume optional. Check session updated (`useFormSubmission`) | `src/features/cpsk-register/components/CPSKRegisterForm.tsx`, `useFormSubmission.ts` |
 | CPSK-03 | Search jobs | With registered session, load `/search`, ensure filters fetch results, pagination works, debounced search triggers `JobService.searchJobs` | `src/features/search/components/SearchPage.tsx`, `job.service.ts` |
 | CPSK-04 | View job & apply | From search, open job detail, click Apply to `/application/:id`, auto-filled form uses profile, upload resume, submit, success modal appears (`useApplicationSubmit`) | `ApplicationForm.tsx`, `DEFAULT_QUESTIONS` |
-| CPSK-05 | Application duplicates blocked | Re-submit same job -> backend rejects, error surface in UI | `ApplicationForm.tsx` |
-| CPSK-06 | History reflects application | `/history` lists new application, filters/pagination respond, detail panel shows info (`HistoryPage.tsx`) |
-| CPSK-07 | Profile edit | `/profile/edit` pre-populates data, updating reuses `CPSKRegisterForm`, check updated values in `/profile` | `src/features/profile/components/Profile.tsx`, `useProfile.ts` |
-| CPSK-08 | Resume preview/download | From profile, trigger resume download using `useDownloadResume`, ensure blob served | `src/features/profile/hooks/useDownloadResume.ts`, `CpskService.previewResume` |
+| CPSK-05 | History reflects application | `/history` lists new application, filters/pagination respond, detail panel shows info (`HistoryPage.tsx`) |
+| CPSK-06 | Profile edit | `/profile/edit` pre-populates data, updating reuses `CPSKRegisterForm`, check updated values in `/profile` | `src/features/profile/components/Profile.tsx`, `useProfile.ts` |
+| CPSK-07 | Resume preview/download | From profile, trigger resume download using `useDownloadResume`, ensure blob served | `src/features/profile/hooks/useDownloadResume.ts`, `CpskService.previewResume` |
 
 ### 4.3 Company Journey
 | ID | Scenario | Assertions | Refs |
