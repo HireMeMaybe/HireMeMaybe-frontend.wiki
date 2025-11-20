@@ -1,4 +1,4 @@
-# ASVS Frontend Implementation Requirements (ฉบับตรวจสอบแล้ว)
+# ASVS Frontend Implementation Requirements
 
 ## Requirements to Implement
 
@@ -60,13 +60,13 @@
 9. **SameSite Cookies** - ตั้งค่าเป็น 'Lax' แล้ว
 10. **Content-Type Headers** - Next.js จัดการอัตโนมัติ
 
-### ⚠️ Partially Implemented (ต้องปรับปรุง):
+### ⚠️ Partially Implemented:
 1. **URL Protocol Validation** - ต้องเพิ่มการตรวจสอบ `javascript:` และ `data:` URLs
 2. **Cookie Security** - ต้องตรวจสอบ NextAuth config ให้ครบ (Secure, __Host- prefix)
 3. **File Validation** - ต้องเพิ่ม magic bytes validation
 4. **CSRF Protection** - NextAuth มีให้ auth แล้ว แต่ API endpoints อื่นควรมี
 
-### ❌ Not Yet Implemented (ต้องทำ):
+### ❌ Not Yet Implemented:
 1. **Security Headers** - ต้องเพิ่มใน next.config.ts:
    - Strict-Transport-Security (HSTS)
    - Content-Security-Policy (CSP)
