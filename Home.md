@@ -17,3 +17,5 @@ Project documents and technical documents are stored in the project wiki on GitH
 [Structure](https://github.com/HireMeMaybe/HireMeMaybe-frontend/wiki/Structure)
 
 [User Manual](https://docs.google.com/document/d/1z9IRqkIsh32ns37K5eMAas-6gD3_LaMT1AKusjAKsHs/edit?usp=sharing)
+
+[Privacy Policy](https://docs.google.com/document/d/1lFHpWAI98sM7tij7kORnSwM8pluL3WHtcX1DGilEl-c/edit?usp=sharing)
